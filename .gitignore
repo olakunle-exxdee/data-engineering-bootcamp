@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+.vscode/
+ny_taxi_postgres_data/
+ny-taxi-volume/
+.ipynb_checkpoints/
