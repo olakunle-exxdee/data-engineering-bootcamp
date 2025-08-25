@@ -1,0 +1,3 @@
+ 
+
+ docker -t taxi_ingest:v001 .
